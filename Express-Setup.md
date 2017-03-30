@@ -15,7 +15,7 @@ From your application root, install and create the task script:
 
 This will create a new file in your root folder called `sketchpad.js`.
 
-### Configure
+## Configure
 
 Now, load Sketchpad and configure the module from the [settings](https://github.com/davestewart/laravel-sketchpad/wiki/Settings) page:
 
@@ -23,7 +23,7 @@ Now, load Sketchpad and configure the module from the [settings](https://github.
 
 Choose "local" or "virtual" machine as required, which will save the required settings to disk.
 
-### Run
+## Run
 
 Finally, run the installation from your application root by calling the `sketchpad.js` script like so:
 
