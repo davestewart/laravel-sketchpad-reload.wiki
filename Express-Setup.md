@@ -6,7 +6,7 @@ If you...
 
 ...you can be up and running in under 30 seconds.
 
-# Install
+## Install
 
 From your application root, install and create the task script:
 
