@@ -1,0 +1,6 @@
+If your files aren't reloading:
+ 
+- make sure you have the correct host for your development setup
+- make sure polling is on for VM setups
+- ensure your paths are root-relative, i.e. `app/Services` not `/app/Services`
+- don't add wildcards (the module will do this for you) so `assets` not `assets/*.css`
