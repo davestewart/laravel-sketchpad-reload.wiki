@@ -6,8 +6,8 @@
 
 **Custom Setup**
 
-- [Install](Custom-Setup)
-- [Configure](Configuration)
+- [Install](Custom-Install)
+- [Config](Custom-Config)
 - [Run](Run)
 
 **Appendix**
