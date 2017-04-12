@@ -27,7 +27,7 @@ Choose "local" or "virtual" machine as required, which will save the required se
 
 Finally, run the installation from your application root by calling the `sketchpad.js` script like so:
 
-    node sketchpad.js
+    node sketchpad
 
 You should see something like the following, indicating LiveReload is running and files are being watched:
 
