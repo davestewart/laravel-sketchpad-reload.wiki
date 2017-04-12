@@ -4,10 +4,11 @@
 - [Express setup](Express-Setup)
 - [Additional watch paths](Additional-Paths)
 
-**Custom Start**
+**Custom Setup**
 
-- [Custom setup](Custom-Setup)
-- [Custom config](Configuration)
+- [Install the package](Custom-Setup)
+- [Configure Sketchpad](Configuration)
+- [Run the package](Commandline)
 
 **Appendix**
 
