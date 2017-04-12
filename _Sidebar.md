@@ -1,6 +1,6 @@
 Intro
 
-- [Home](Home)
+- [Sketchpad Reload](Sketchpad-Reload)
 
 Setup
 
