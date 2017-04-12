@@ -6,6 +6,8 @@ If you...
 
 ...you can be up and running in under 30 seconds.
 
+If you have any problems, see the [Custom Setup](Custom-Install) pages for a more detailed walkthrough.
+
 ## Install
 
 From your application root, install the package and and create the task script:
@@ -33,9 +35,6 @@ You should see something like the following, indicating LiveReload is running an
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24477964/fcd25a62-14d0-11e7-9993-c98408873e7e.png)
 
-## Troubleshooting
-
-If you have any problems, see the [Custom Setup](Custom-Install) pages for more detailed information.
 
 ---
 **Next**: [Additional paths](Additional-Paths)
