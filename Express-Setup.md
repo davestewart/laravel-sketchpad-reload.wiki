@@ -23,11 +23,13 @@ Now, load Sketchpad and configure the module from the [settings](https://github.
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24477868/9fb9b4e2-14d0-11e7-806a-a72472e6678d.png)
 
-Choose "local" or "virtual" machine as required, which will save the required settings to disk.
+Choose "local" or "virtual" machine, depending on where you want to run the Node task from, which will save the required settings to disk.
+
+Note that you'll need to reload the page when prompted.
 
 ## Run
 
-Finally, run the installation from your application root by calling the `sketchpad.js` script like so:
+Finally, run the installation from your application root (make sure to mirror your choice of local machine or VM based on the previous settings) by calling the `sketchpad.js` script like so:
 
     node sketchpad
 
