@@ -9,7 +9,8 @@ For initial setup:
 For paths:
 
 - ensure paths are root-relative, i.e. `app/Services` not `/app/Services`
+- don't add wildcards (the module will do this for you) so `assets` not `assets/*.css`
 
 For head content:
 
-- don't add wildcards (the module will do this for you) so `assets` not `assets/*.css`
+- scripts are run safely using jQuery; check the console for error messages
