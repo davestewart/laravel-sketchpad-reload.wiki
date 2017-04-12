@@ -5,13 +5,15 @@ For this example, we're going to:
 - install Sketchpad Reload in the custom Sketchpad installation folder `sketchpad/`
 - pretend the `storage/` folder is in a subfolder of the main install:
 
-    +- myawesomesite.dev
-        +- app
-        +- ...
-        +- sketchpad     <- sketchpad installation folder
-        +- support
-        |   +- storage   <- storage folder
-        +- ...
+```
++- myawesomesite.dev
+    +- app
+    +- ...
+    +- sketchpad     <- sketchpad installation folder
+    +- support
+    |   +- storage   <- storage folder
+    +- ...
+```
 
 ## Install
 
