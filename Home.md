@@ -9,3 +9,5 @@ By default it:
 - reloads the navigation when any controllers updated, added or deleted
 
 Sketchpad Reload also runs as a standalone script – no need to integrate with any build processes!
+
+> **Next**: [Express Setup](express-Setup)
