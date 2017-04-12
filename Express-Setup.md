@@ -6,6 +6,8 @@ If you...
 
 ...you can be up and running in under 30 seconds.
 
+If not click [here](Custom-Setup) for custom setup.
+
 ## Install
 
 From your application root, install and create the task script:
