@@ -5,6 +5,6 @@ Quick Start
 
 Custom setup
 
-- [Custom Setup](Custom-Setup)
-- [Custom Config](Configuration)
+- [Setup](Custom-Setup)
+- [Config](Configuration)
 - [Troubleshooting](Troubleshooting)
