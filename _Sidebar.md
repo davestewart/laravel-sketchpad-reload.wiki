@@ -1,11 +1,11 @@
 Quick Start
 
 - [Home](Home)
-- [Express Setup](Express-Setup)
+- [Express setup](Express-Setup)
+- [Additional watch paths](Additional-Paths)
 
 Custom setup
 
-- [Custom Setup](Custom-Setup)
-- [Custom Config](Configuration)
-- [Additional Paths](Additional-Paths)
+- [Custom setup](Custom-Setup)
+- [Custom config](Configuration)
 - [Troubleshooting](Troubleshooting)
