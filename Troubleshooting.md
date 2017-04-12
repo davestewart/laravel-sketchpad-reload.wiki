@@ -6,9 +6,9 @@ For initial setup:
 - make sure polling is **on** for VM setups
 - look at the Development Tools console for messages 
 
-For folders:
+For paths:
 
-- ensure your paths are root-relative, i.e. `app/Services` not `/app/Services`
+- ensure paths are root-relative, i.e. `app/Services` not `/app/Services`
 
 For head content:
 
