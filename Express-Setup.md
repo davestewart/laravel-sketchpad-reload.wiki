@@ -33,7 +33,9 @@ You should see something like the following, indicating LiveReload is running an
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24477964/fcd25a62-14d0-11e7-9993-c98408873e7e.png)
 
-If you have any problems at this stage, see the [Custom config](Custom-Config) page.
+## Troubleshooting
+
+If you have any problems, see the [Custom setup](Custom-Setup) pages for more detailed information.
 
 ---
 **Next**: [Additional paths](Additional-Paths)
