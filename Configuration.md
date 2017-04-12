@@ -48,7 +48,7 @@ Note that there is no need for `.js` this time, as we're asking node to run the 
 If subsequent changes in your Sketchpad files don't appear to reload, you can come back to the settings page and make additional changes. The Sketchpad Reload module will **automatically reload** when it detects changes in the LiveReload setup.
 
 
-# Additional paths
+## Additional paths
 
 You may have noticed that the Sketchpad settings page allows you to configure **Additional paths** to watch. These can trigger Sketchpad to reload when changes in related files are detected. 
 
