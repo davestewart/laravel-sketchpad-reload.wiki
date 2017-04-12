@@ -10,4 +10,5 @@ By default it:
 
 Sketchpad Reload also runs as a standalone script – no need to integrate with any build processes!
 
-> **Next**: [Express Setup](express-Setup)
+---
+**Next**: [Express Setup](express-Setup)
