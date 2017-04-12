@@ -3,6 +3,7 @@ If your files aren't reloading, first check the [Settings](Custom-Config) page.
 For initial setup:
 
 - make sure you specify the correct host for your development setup
+- reload the page when changing hosts
 - make sure polling is **on** for VM setups
 - look at the Development Tools console for messages 
 
