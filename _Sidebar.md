@@ -2,9 +2,9 @@ Quick Start
 
 - [Home](Home)
 - [Setup](Express-Setup)
-- [Config](Configuration)
 
-Additional Info
+Custom setup
 
 - [Custom Setup](Custom-Setup)
+- [Custom Config](Configuration)
 - [Troubleshooting](Troubleshooting)
