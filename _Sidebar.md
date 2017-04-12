@@ -2,7 +2,7 @@ Quick Start
 
 - [Home](Home)
 - [Setup](Express-Setup)
-- [Configuration](Configuration)
+- [Config](Configuration)
 
 Additional Info
 
