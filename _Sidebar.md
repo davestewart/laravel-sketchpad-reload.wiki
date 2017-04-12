@@ -6,9 +6,9 @@
 
 **Custom Setup**
 
-- [Install the package](Custom-Setup)
-- [Configure Sketchpad](Configuration)
-- [Run the package](Commandline)
+- [Install](Custom-Setup)
+- [Configure](Configuration)
+- [Run](Run)
 
 **Appendix**
 
