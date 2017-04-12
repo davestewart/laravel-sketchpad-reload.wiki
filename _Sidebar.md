@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Express setup](Express-Setup)
-- [Additional watch paths](Additional-Paths)
+- [Additional paths](Additional-Paths)
 
 **Custom Setup**
 
