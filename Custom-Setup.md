@@ -1,6 +1,9 @@
 If you want to install Sketchpad Reload to a custom folder or your `storage/` folder is non-standard, you'll need to configure the module so it knows where things are.
 
-For this example, **we're going to install Sketchpad Reload in the custom Sketchpad installation folder** `sketchpad/`, and pretend the `storage/` folder is in a subfolder of the main install:
+For this example, we're going to:
+
+- install Sketchpad Reload in the custom Sketchpad installation folder `sketchpad/`
+- pretend the `storage/` folder is in a subfolder of the main install:
 
     +- myawesomesite.dev
         +- app
