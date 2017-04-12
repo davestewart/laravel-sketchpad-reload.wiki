@@ -34,4 +34,4 @@ There are 3 presets to choose from which work with a Laravel Homestead, localhos
 All configuration options will be passed to the Node [LiveReload](https://github.com/livereload/livereload-js) instance.
 
 ---
-**Next**: [Run](Run) the package
+**Next**: [Run](Run)
