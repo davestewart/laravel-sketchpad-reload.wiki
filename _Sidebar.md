@@ -1,7 +1,7 @@
 Quick Start
 
 - [Home](Home)
-- [Setup](Express-Setup)
+- [Express Setup](Express-Setup)
 
 Custom setup
 
