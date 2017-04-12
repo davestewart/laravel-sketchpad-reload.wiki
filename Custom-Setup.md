@@ -34,4 +34,6 @@ In the above snippet, see how the the first and second arguments to the `sketchp
 
 **You should edit these parameters as required for your setup.**
 
+## Next steps
+
 Once installed, you'll need to [configure](Configuration) the Sketchpad front end to hook into LiveReload.
