@@ -31,7 +31,10 @@ There are 3 presets to choose from which work with a Laravel Homestead, localhos
     host        : "myawesomesite.dev"
     usePolling  : false // set to true for VM setups!
 
+
 All configuration options will be passed to the Node [LiveReload](https://github.com/livereload/livereload-js) instance.
+
+Choose the **Custom** setup if neither of the other options work for you.
 
 ---
 **Next**: [Run](Run)
