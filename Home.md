@@ -1,5 +1,3 @@
-## Intro
-
 Sketchpad Reload is Node module that provides file watching and live-reloading capability for [Laravel Sketchpad](https://github.com/davestewart/laravel-sketchpad).
 
 By default it:
@@ -11,8 +9,3 @@ By default it:
 - reloads the navigation when any controllers updated, added or deleted
 
 Sketchpad Reload also runs as a standalone script – no need to integrate with any build processes!
-
-## Next steps:
-
-- [Express Setup](Express-Setup)
-- [Additional Paths](Additional-Paths)
