@@ -35,7 +35,7 @@ You should see something like the following, indicating LiveReload is running an
 
 ## Troubleshooting
 
-If you have any problems, see the [Custom setup](Custom-Setup) pages for more detailed information.
+If you have any problems, see the [Custom Setup](Custom-Install) pages for more detailed information.
 
 ---
 **Next**: [Additional paths](Additional-Paths)
