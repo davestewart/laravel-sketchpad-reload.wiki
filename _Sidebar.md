@@ -13,4 +13,4 @@
 **Appendix**
 
 - [Troubleshooting](Troubleshooting)
-- [Integrating with your build process](Build-Process)
+- [Build processes](Build-Processes)
