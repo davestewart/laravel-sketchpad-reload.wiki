@@ -1,14 +1,8 @@
-Intro
-
-- [Sketchpad Reload](Sketchpad-Reload)
-
-Setup
-
+- [Home](Home)
 - [Express Setup](Express-Setup)
+
+Additional Info
+
 - [Custom Setup](Custom-Setup)
-
-
-Info
-
 - [Additional Paths](Additional-Paths)
 - [Troubleshooting](Troubleshooting)
