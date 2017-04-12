@@ -4,8 +4,8 @@ Intro
 
 Setup
 
-- [Custom Setup](Custom-Setup)
 - [Express Setup](Express-Setup)
+- [Custom Setup](Custom-Setup)
 
 
 Info
