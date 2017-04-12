@@ -4,7 +4,7 @@ Quick Start
 - [Express setup](Express-Setup)
 - [Additional watch paths](Additional-Paths)
 
-Custom start
+Custom Start
 
 - [Custom setup](Custom-Setup)
 - [Custom config](Configuration)
