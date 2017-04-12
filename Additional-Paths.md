@@ -8,3 +8,6 @@ Simply add those folders as so:
     app/Models
 
 Any changes to files in those folders will trigger Sketchpad to re-run any current controller methods you may be working on.
+
+---
+**Next**: [Troubleshooting](Troubleshooting)
