@@ -8,7 +8,7 @@ Configuration depends primarily on:
 1. how you're **hosting** the site you're running Sketchpad on
 2. whether you run the task script from the **local** or **virtual** machine
 
-### Setup options
+## Setup options
 
 There are 3 presets to choose from which work with a Laravel Homestead, localhost, or custom configuration.
 
@@ -34,7 +34,7 @@ There are 3 presets to choose from which work with a Laravel Homestead, localhos
 All configuration options will be passed to the Node [LiveReload](https://github.com/livereload/livereload-js) instance.
 
 
-### Run
+## Run
 
 You should now be able to run Sketchpad Reload from the root of your app:
 
