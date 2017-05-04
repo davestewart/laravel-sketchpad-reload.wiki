@@ -35,7 +35,7 @@ Finally, run the installation from your application root (make sure to mirror yo
 
 You should see something like the following, indicating LiveReload is running and files are being watched:
 
-![image](https://cloud.githubusercontent.com/assets/132681/24477964/fcd25a62-14d0-11e7-9993-c98408873e7e.png)
+![image](https://cloud.githubusercontent.com/assets/132681/25703990/bf9f08aa-30cf-11e7-9795-fe3b657de6bf.png)
 
 
 ---
