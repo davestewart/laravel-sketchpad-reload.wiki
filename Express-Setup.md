@@ -10,9 +10,12 @@ If you have any problems, see the [Custom Setup](Custom-Install) pages for a mor
 
 ## Install
 
-From your application root, install the package and and create the task script:
+From your application root, install the package:
 
     npm install sketchpad-reload --save
+
+Next, create the task script:
+
     echo "require('sketchpad-reload')().watch()" > sketchpad.js
 
 This will create a new file in your root folder called `sketchpad.js`.
