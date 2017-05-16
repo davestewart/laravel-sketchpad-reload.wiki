@@ -24,7 +24,7 @@ First, install the module in the `sketchpad/` folder:
 
 Now, create a new, default task script...
 
-    touch sketchpad.js
+    touch index.js
     
 ...and copy this code to it:
 
