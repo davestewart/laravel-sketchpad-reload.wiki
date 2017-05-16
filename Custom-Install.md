@@ -28,11 +28,11 @@ Now, create a new, default task script...
     
 ...and copy this code to it:
 
-    var sketchpad = require('sketchpad-reload')
-    var server = sketchpad('../', 'support/storage')
-    server.watch()
+    require('sketchpad-reload')
+        .init('../', 'support/storage')
+        .watch()
 
-In the above snippet, see how the the first and second arguments to the `sketchpad()` function tell it the location of:
+In the above snippet, `init()`'s first and second arguments pass the location of:
 
 - the Laravel root folder (relative or absolute to the module)
 - the Laravel storage folder (relative to the Laravel root)
