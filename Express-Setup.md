@@ -14,7 +14,7 @@ From your application root, install the package:
 
     npm install sketchpad-reload --save
 
-However you like, create a new file `sketchpad.js`, add the following code, and save:
+Next, create a new file `sketchpad.js`, add the following code, and save:
 
     require('sketchpad-reload').watch()
 
